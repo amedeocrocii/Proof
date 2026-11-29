@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleDevelopmentRegion</key><string>en</string>
+    <key>CFBundleExecutable</key><string>Proof</string>
+    <key>CFBundleIdentifier</key><string>app.proof.local</string>
+    <key>CFBundleInfoDictionaryVersion</key><string>6.0</string>
+    <key>CFBundleName</key><string>Proof</string>
+    <key>CFBundleDisplayName</key><string>Proof</string>
+    <key>CFBundlePackageType</key><string>APPL</string>
+    <key>CFBundleShortVersionString</key><string>1.3.0</string>
+    <key>CFBundleVersion</key><string>__BUILD_NUMBER__</string>
+    <key>LSMinimumSystemVersion</key><string>__MIN_MACOS__</string>
+    <key>LSUIElement</key><true/>
+    <key>NSHighResolutionCapable</key><true/>
+    <key>NSAppTransportSecurity</key>
+    <dict><key>NSAllowsLocalNetworking</key><true/></dict>
+    <key>NSAppleEventsUsageDescription</key><string>Proof shows what's playing in Spotify or Music on the Touch Bar and controls shuffle and repeat.</string>
+    <key>NSCalendarsFullAccessUsageDescription</key><string>Proof shows your next event and a Join button on the Touch Bar.</string>
+    <key>NSCalendarsUsageDescription</key><string>Proof shows your next event and a Join button on the Touch Bar.</string>
+    <key>NSHumanReadableCopyright</key><string>Personal build</string>
+</dict>
+</plist>

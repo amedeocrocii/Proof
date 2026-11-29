@@ -1,0 +1,25 @@
+# macOS
+.DS_Store
+
+# Swift Package Manager / Xcode build output
+.build/
+build/
+.swiftpm/
+DerivedData/
+*.xcodeproj/xcuserdata/
+*.xcworkspace/xcuserdata/
+
+# Personal config (copied from config/LocalConfig.example.swift on first build)
+Sources/*/LocalConfig.swift
+
+# Local notes and dev tooling
+NOTES.md
+.claude/
+CLAUDE.md
+AGENTS.md
+graphify-out/
+.gitattributes
+build.log
+.built
+.rebuild
+.logs-only
